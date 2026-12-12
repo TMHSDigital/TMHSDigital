@@ -15,7 +15,7 @@
 <br>
 <a href="https://github.com/TMHSDigital/Free-Game-Dev-Assets"><img src="https://img.shields.io/github/stars/TMHSDigital/Free-Game-Dev-Assets?style=flat-square&amp;label=Free-Game-Dev-Assets%20%E2%98%85&amp;labelColor=1e1e2e&amp;color=00A0F0" alt="Free-Game-Dev-Assets stars" /></a>&nbsp;
 <a href="https://github.com/TMHSDigital/Blender-Developer-Tools"><img src="https://img.shields.io/github/stars/TMHSDigital/Blender-Developer-Tools?style=flat-square&amp;label=Blender-Developer-Tools%20%E2%98%85&amp;labelColor=1e1e2e&amp;color=00A0F0" alt="Blender-Developer-Tools stars" /></a>&nbsp;
-<a href="https://github.com/TMHSDigital/CFX-Developer-Tools"><img src="https://img.shields.io/github/stars/TMHSDigital/CFX-Developer-Tools?style=flat-square&amp;label=CFX-Developer-Tools%20%E2%98%85&amp;labelColor=1e1e2e&amp;color=00A0F0" alt="CFX-Developer-Tools stars" /></a>
+<a href="https://github.com/TMHSDigital/steam-mcp"><img src="https://img.shields.io/github/stars/TMHSDigital/steam-mcp?style=flat-square&amp;label=steam-mcp%20%E2%98%85&amp;labelColor=1e1e2e&amp;color=00A0F0" alt="steam-mcp stars" /></a>
 </td></tr></table>
 <!-- TOP-REPOS:END -->
 
